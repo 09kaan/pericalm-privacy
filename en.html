@@ -40,28 +40,31 @@
       <h2>2. Local On-Device Storage &amp; iCloud Backup Exclusion</h2>
       <p>All entries you record—including symptoms, severity ratings, optional triggers, cycle dates, treatment/HRT schedules, custom symptoms, and questions—are stored exclusively inside your device's local SwiftData database. The database directory is marked as excluded from iCloud backups (<code>isExcludedFromBackup = true</code>) to align with Apple App Store Review Guideline 5.1.3(ii) protecting sensitive health and wellness data.</p>
 
-      <h2>3. Face ID &amp; Biometric Lock</h2>
+      <h2>3. Apple Health (HealthKit)</h2>
+      <p>If you choose to enable Apple Health integration in Settings, PeriCalm requests <strong>read-only</strong> access to sleep analysis, resting heart rate, and heart rate variability (HRV) solely to display optional summaries on your device and inside your Doctor Visit PDF. HealthKit data never leaves your device, is never shared with third parties, and is never used for advertising or marketing (in strict compliance with Apple App Store Review Guideline 5.1.3).</p>
+
+      <h2>4. Face ID &amp; Biometric Lock</h2>
       <p>If you enable Face ID Lock, authentication is handled solely by Apple's on-device <code>LocalAuthentication</code> framework. PeriCalm never accesses, reads, or stores biometric data.</p>
 
-      <h2>4. Local Notifications</h2>
+      <h2>5. Local Notifications</h2>
       <p>Reminders for check-ins, supplements, or HRT schedules are scheduled locally via Apple's <code>UNUserNotificationCenter</code>. No push notification server is used. You may enable discreet generic wording in Settings at any time.</p>
 
-      <h2>5. PDF Reports &amp; JSON Backups</h2>
+      <h2>6. PDF Reports &amp; JSON Backups</h2>
       <p>When you generate a 1-page Doctor Visit Summary PDF or export a local JSON backup, the file is created entirely on your device and shared only where you explicitly choose using the iOS Share Sheet (for example, printing, saving to Files, or sending to your clinician).</p>
 
-      <h2>6. In-App Purchases &amp; Subscriptions</h2>
+      <h2>7. In-App Purchases &amp; Subscriptions</h2>
       <p>Optional Pro upgrades (Monthly, and Annual with 7-day free trial) are processed exclusively by Apple through StoreKit 2. PeriCalm does not receive your credit card details, billing address, or Apple ID email.</p>
 
-      <h2>7. Medical Disclaimer</h2>
+      <h2>8. Medical Disclaimer</h2>
       <p>PeriCalm is a general-wellness journaling and personal tracking tool. It does not provide medical advice, diagnosis, treatment, or dosage recommendations. Always consult a qualified healthcare professional before starting, changing, or stopping any medication or hormone therapy.</p>
 
-      <h2>8. Data Deletion &amp; Your Rights (GDPR / UK GDPR / CCPA / KVKK)</h2>
+      <h2>9. Data Deletion &amp; Your Rights (GDPR / UK GDPR / CCPA / KVKK)</h2>
       <p>Because your data never leaves your device, you maintain full control at all times. You can delete individual entries inside the app or remove all PeriCalm data permanently by deleting the app from your iPhone or iPad.</p>
 
-      <h2>9. Changes to This Policy</h2>
+      <h2>10. Changes to This Policy</h2>
       <p>If we ever update this Privacy Policy, we will post the revised version on this page and update the effective date above.</p>
 
-      <h2>10. Contact</h2>
+      <h2>11. Contact</h2>
       <p>For questions, feedback, or privacy inquiries: <a href="mailto:kaandurukan09@hotmail.com">kaandurukan09@hotmail.com</a></p>
     </article>
   </main>
